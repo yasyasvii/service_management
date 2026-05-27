@@ -1,0 +1,48 @@
+<div class="raise-ticket-page">
+    <h2>Raise Ticket</h2>
+    <p class="subtitle">Create a new support request</p>
+  
+    <form (ngSubmit)="submitTicket()">
+      <div class="form-group">
+        <label>Department</label>
+        <select name="department" [(ngModel)]="selectedDepartment">
+          <option value="">Select Department</option>
+          <option *ngFor="let dept of departments" [value]="dept">
+            {{ dept }}
+          </option>
+        </select>
+      </div>
+  
+      <div class="form-group">
+        <label>Request Type</label>
+        <select name="requestType" [(ngModel)]="selectedRequestType">
+          <option value="">Select Request Type</option>
+          <option *ngFor="let request of requestTypes" [value]="request">
+            {{ request }}
+          </option>
+        </select>
+      </div>
+  
+      <div class="form-group">
+        <label>Description</label>
+        <textarea
+          name="description"
+          rows="4"
+          [(ngModel)]="ticket.description"
+          placeholder="Describe your issue"
+        ></textarea>
+      </div>
+  
+      <div class="form-group">
+        <label>Priority</label>
+        <select name="priority" [(ngModel)]="ticket.priority">
+          <option value="">Select Priority</option>
+          <option value="Low">Low</option>
+          <option value="Medium">Medium</option>
+          <option value="High">High</option>
+        </select>
+      </div>
+  
+      <button type="submit">Submit Ticket</button>
+    </form>
+  </div>

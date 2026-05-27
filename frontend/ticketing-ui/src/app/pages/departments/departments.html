@@ -1,0 +1,35 @@
+<div class="departments-page">
+
+    <div class="header">
+      <h2>Departments</h2>
+  
+      <button>Add Department</button>
+    </div>
+  
+    <table>
+  
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Department Name</th>
+          <th>Created At</th>
+        </tr>
+      </thead>
+  
+      <tbody>
+  
+        <tr *ngFor="let dept of departments">
+  
+          <td>{{ dept.id }}</td>
+  
+          <td>{{ dept.name }}</td>
+  
+          <td>{{ dept.createdAt }}</td>
+  
+        </tr>
+  
+      </tbody>
+  
+    </table>
+  
+  </div>

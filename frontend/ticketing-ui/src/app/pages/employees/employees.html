@@ -1,0 +1,30 @@
+<div class="employees-page">
+    <div class="header">
+      <h2>Employees</h2>
+      <button>Add Employee</button>
+    </div>
+  
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Full Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Department</th>
+        </tr>
+      </thead>
+  
+      <tbody>
+        <tr *ngFor="let emp of employees">
+          <td>{{ emp.id }}</td>
+          <td>{{ emp.name }}</td>
+          <td>{{ emp.email }}</td>
+          <td>
+            <span class="role">{{ emp.role }}</span>
+          </td>
+          <td>{{ emp.department }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>

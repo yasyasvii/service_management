@@ -1,0 +1,32 @@
+<div class="tickets-page">
+    <div class="header">
+      <h2>Tickets</h2>
+      <button>Raise New Ticket</button>
+    </div>
+  
+    <table>
+      <thead>
+        <tr>
+          <th>Ticket ID</th>
+          <th>Employee</th>
+          <th>Request Type</th>
+          <th>Department</th>
+          <th>Assigned To</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+  
+      <tbody>
+        <tr *ngFor="let ticket of tickets">
+          <td>#{{ ticket.id }}</td>
+          <td>{{ ticket.employee }}</td>
+          <td>{{ ticket.requestType }}</td>
+          <td>{{ ticket.department }}</td>
+          <td>{{ ticket.assignedTo }}</td>
+          <td>
+            <span class="status">{{ ticket.status }}</span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>

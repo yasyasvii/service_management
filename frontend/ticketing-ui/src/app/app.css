@@ -1,0 +1,55 @@
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+  }
+  
+  .sidebar {
+    width: 230px;
+    background-color: #1f2937;
+    color: white;
+    padding: 24px;
+  }
+  
+  .sidebar h2 {
+    margin-bottom: 30px;
+    font-size: 22px;
+  }
+  
+  .sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 16px;
+    padding: 10px;
+    border-radius: 6px;
+  }
+  
+  .sidebar a:hover {
+    background-color: #374151;
+  }
+  
+  .main-content {
+    flex: 1;
+  }
+  
+  .navbar {
+    background-color: white;
+    padding: 20px 30px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .navbar h1 {
+    margin: 0;
+    font-size: 24px;
+  }
+  
+  .navbar p {
+    margin: 5px 0 0;
+    color: #666;
+  }
+  
+  .page-area {
+    padding: 30px;
+  }

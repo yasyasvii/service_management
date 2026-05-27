@@ -1,0 +1,24 @@
+<div class="request-types-page">
+    <div class="header">
+      <h2>Request Types</h2>
+      <button>Add Request Type</button>
+    </div>
+  
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Request Type</th>
+          <th>Department</th>
+        </tr>
+      </thead>
+  
+      <tbody>
+        <tr *ngFor="let request of requestTypes">
+          <td>{{ request.id }}</td>
+          <td>{{ request.name }}</td>
+          <td>{{ request.department }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>

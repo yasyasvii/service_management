@@ -1,0 +1,41 @@
+<div class="dashboard">
+    <h2>Dashboard</h2>
+    <p class="subtitle">Overview of support tickets</p>
+  
+    <div class="stats-grid">
+      <div class="stat-card" *ngFor="let stat of stats">
+        <h3>{{ stat.title }}</h3>
+        <p>{{ stat.count }}</p>
+      </div>
+    </div>
+  
+    <div class="section">
+      <h3>Recent Tickets</h3>
+  
+      <table>
+        <thead>
+          <tr>
+            <th>Ticket ID</th>
+            <th>Employee</th>
+            <th>Request Type</th>
+            <th>Department</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+  
+        <tbody>
+          <tr *ngFor="let ticket of recentTickets">
+            <td>#{{ ticket.id }}</td>
+            <td>{{ ticket.employee }}</td>
+            <td>{{ ticket.requestType }}</td>
+            <td>{{ ticket.department }}</td>
+            <td>
+              <span class="status">
+                {{ ticket.status }}
+              </span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
